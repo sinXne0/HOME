@@ -1,0 +1,112 @@
+╔══════════════════════════════════════════════════════════════╗
+║           HOME/DARKSEC - AUDIO SYSTEM QUICK REF              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🔊 AUDIO FILES (13 total, 5.4 MB)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📢 SOUND EFFECTS (8 files):
+   typing.wav      - Keyboard click (800Hz, 0.1s)
+   beep.wav        - Standard beep (1000Hz, 0.2s)
+   beep_low.wav    - Low tone (500Hz, 0.2s)
+   beep_high.wav   - High tone (2000Hz, 0.2s)
+   alert.wav       - Warning siren (oscillating, 0.5s)
+   success.wav     - Victory chime (C-E-G chord, 0.8s)
+   error.wav       - Error buzz (harsh, 0.3s)
+   glitch.wav      - Digital glitch (random, 0.2s)
+
+🎵 BACKGROUND MUSIC (5 tracks):
+   menu_music.wav    - Atmospheric (Am-F-C-G, 40s)
+   tension.wav       - Mission music (A minor, 20s)
+   hacking_loop.wav  - Active hacking (120 BPM, 30s)
+   victory.wav       - Success fanfare (2s)
+   ambient_drone.wav - Dark atmosphere (55-220Hz, 30s)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎮 WHEN SOUNDS PLAY:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+INTRO SEQUENCE:
+  🔊 menu_music.wav     (loops) - Background music
+  🔊 beep_low.wav      (3×)     - Connection messages
+  🔊 beep_high.wav     (1×)     - Access granted
+
+MAIN MENU:
+  🎵 menu_music.wav     (loops) - Continues from intro
+  🔊 beep.wav          (each)  - Menu selections
+  🔊 beep_low.wav      (1×)     - Quit option
+
+MISSION BRIEFING:
+  🎵 tension.wav       (plays)  - Mission music
+  🔊 alert.wav         (1×)     - Mission appears
+  🔊 beep_high.wav     (1×)     - Accept mission
+  🔊 beep_low.wav      (1×)     - Decline
+
+DURING MISSION:
+  🎵 hacking_loop.wav  (loops)  - Active hacking
+  🔊 beep_high.wav     (each)   - Phase complete
+  🔊 glitch.wav        (1×)     - Phase failed
+
+MISSION COMPLETE:
+  🎵 victory.wav       (plays)  - Victory music
+  🔊 success.wav       (1×)     - Success chime
+
+MISSION FAILED:
+  🎵 alert.wav         (plays)  - Danger music
+  🔊 error.wav         (1×)     - Failure sound
+
+BLACK MARKET:
+  🔊 success.wav       (1×)     - Purchase made
+  🔊 error.wav         (1×)     - Insufficient credits
+
+LAY LOW:
+  🔊 success.wav       (1×)     - Heat reduced
+  🔊 error.wav         (1×)     - Insufficient credits
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ AUDIO CONTROLS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Toggle Audio:      Main Menu → 9. Settings → 2. Audio
+Regenerate Files:  python3 generate_audio.py
+Volume:            60% default (adjustable in code)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TECHNICAL SPECS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Format:        WAV (16-bit PCM)
+Sample Rate:   22050 Hz
+Channels:      Stereo (some mono)
+Engine:        pygame.mixer
+Generator:     numpy + procedural synthesis
+
+Sound Effects: pygame.mixer.Sound (one-shot)
+Music Tracks:  pygame.mixer.music (looping/sequential)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📝 CODE INTEGRATION POINTS (26+):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Main Menu:         11 beep sounds
+Mission System:     9 sounds (alerts, beeps, success/error)
+Minigames:          2 sounds (success/glitch per phase)
+Black Market:       2 sounds (purchase/error)
+Lay Low:            2 sounds (success/error)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ STATUS: COMPLETE
+🎮 All sounds integrated
+🎵 All music playing
+🔊 26+ trigger points
+💯 100% functional
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 ENJOY THE FULL AUDIO EXPERIENCE!
+

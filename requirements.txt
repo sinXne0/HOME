@@ -1,0 +1,15 @@
+# HOME/DARKSEC - Requirements
+# A Cyberpunk Hacking Adventure
+
+# Core dependency for cross-platform terminal colors
+colorama>=0.4.6
+
+# Audio support (HIGHLY RECOMMENDED for sound effects)
+pygame>=2.5.0
+
+# For sound generation (optional, but enables better audio)
+numpy>=1.24.0
+
+# Note: Game will run without these but with reduced effects
+# - Without colorama: No colors
+# - Without pygame/numpy: No sound effects (only visualizer)
